@@ -7497,6 +7497,12 @@
         "type": "object",
         "description": "An information summary for a Service.\n\nEach Service has a unique name within the tailnet, one IPv4 and one IPv6 address, optional comment, list of ports, \nand optional tags.\n",
         "properties": {
+          "id": {
+            "type": "string",
+            "readOnly": true,
+            "description": "A stable identifier for the Service, assigned by the system. It is unique within the\ntailnet and, unlike the name, does not change when the Service is renamed.\n",
+            "example": "vrf411111111CNTRL"
+          },
           "name": {
             "type": "string",
             "description": "The unique name of the Service.",
